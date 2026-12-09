@@ -43,5 +43,5 @@ UPDATE users SET role = 'admin' WHERE email = 'your@email.com';
 
 ## Team
 | Name | Contribution |
-|------|--------------|
+|abdulaziz nukhilan|--------------|
 |      |              |
