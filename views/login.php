@@ -1,0 +1,23 @@
+<?php $title = 'Login'; include __DIR__ . '/partials/header.php'; ?>
+<div class="card">
+  <h2>Login</h2>
+  <?php if (!empty($success)): ?>
+    <div class="alert success"><?= htmlspecialchars($success) ?></div>
+  <?php endif; ?>
+  <?php if ($errors): ?>
+    <div class="alert error"><ul>
+      <?php foreach ($errors as $e): ?><li><?= htmlspecialchars($e) ?></li><?php endforeach; ?>
+    </ul></div>
+  <?php endif; ?>
+  <form method="post" id="loginForm" novalidate>
+    <div class="alert error js-errors" style="display:none"></div>
+    <label>Email</label>
+    <input type="email" name="email" value="<?= htmlspecialchars($old['email']) ?>">
+    <label>Password</label>
+    <input type="password" name="password">
+    <button type="submit">Login</button>
+    <p class="muted">No account? <a href="register.php">Register</a></p>
+  </form>
+</div>
+<script src="js/validation.js"></script>
+<?php include __DIR__ . '/partials/footer.php'; ?>
